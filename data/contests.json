@@ -144,6 +144,35 @@
           "name": "甘蔗"
         }
       ]
+    },
+    {
+      "id": 6,
+      "title": "第6期",
+      "theme": "无人模の造景大作战",
+      "date": "2026-11-26",
+      "description": "本期搭配赛为：纯搭，不允许p图",
+      "images": [
+        "images/第6期/rank1.jpeg",
+        "images/第6期/rank2.png",
+        "images/第6期/rank3.jpeg"
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "image": "images/第6期/rank1.jpeg",
+          "name": "小黑"
+        },
+        {
+          "rank": 2,
+          "image": "images/第6期/rank2.png",
+          "name": "芋圆奶绿"
+        },
+        {
+          "rank": 3,
+          "image": "images/第6期/rank3.jpeg",
+          "name": "芭特福莱"
+        }
+      ]
     }
   ]
 }
