@@ -173,6 +173,35 @@
           "name": "芭特福莱"
         }
       ]
+    },
+    {
+      "id": 7,
+      "title": "第7期",
+      "theme": "暖暖の诞生日",
+      "date": "2026-12-06",
+      "description": "本期搭配赛允许p图",
+      "images": [
+        "images/第7期/rank1.png",
+        "images/第7期/rank2.png",
+        "images/第7期/rank3.png"
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "image": "images/第7期/rank1.png",
+          "name": "喵喵球"
+        },
+        {
+          "rank": 2,
+          "image": "images/第7期/rank2.png",
+          "name": "烧橡树"
+        },
+        {
+          "rank": 3,
+          "image": "images/第7期/rank3.png",
+          "name": "霜珩"
+        }
+      ]
     }
   ]
 }
