@@ -202,6 +202,35 @@
           "name": "霜珩"
         }
       ]
+    },
+    {
+      "id": 8,
+      "title": "第8期",
+      "theme": "荒漠玫瑰",
+      "date": "2026-12-10",
+      "description": "本期搭配赛不允许p图",
+      "images": [
+        "images/第8期/rank1.png",
+        "images/第8期/rank2.jpeg",
+        "images/第8期/rank3.jpeg"
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "image": "images/第8期/rank1.png",
+          "name": "子晰"
+        },
+        {
+          "rank": 2,
+          "image": "images/第8期/rank2.jpeg",
+          "name": "等不到晚安"
+        },
+        {
+          "rank": 3,
+          "image": "images/第8期/rank3.jpeg",
+          "name": "。"
+        }
+      ]
     }
   ]
 }
