@@ -231,6 +231,35 @@
           "name": "。"
         }
       ]
+    },
+    {
+      "id": 9,
+      "title": "第9期",
+      "theme": "仿游戏立绘",
+      "date": "2026-12-17",
+      "description": "本期搭配赛允许p图",
+      "images": [
+        "images/第9期/rank1.jpg",
+        "images/第9期/rank2.png",
+        "images/第9期/rank3.png"
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "image": "images/第9期/rank1.jpg",
+          "name": "yakitorri"
+        },
+        {
+          "rank": 2,
+          "image": "images/第9期/rank2.png",
+          "name": "PotatoHead"
+        },
+        {
+          "rank": 3,
+          "image": "images/第9期/rank3.png",
+          "name": "霜珩"
+        }
+      ]
     }
   ]
 }
