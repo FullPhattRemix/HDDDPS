@@ -260,6 +260,35 @@
           "name": "霜珩"
         }
       ]
+    },
+    {
+      "id": 10,
+      "title": "第10期",
+      "theme": "黑白背景无特姿の搭配大作战",
+      "date": "2026-12-27",
+      "description": "本期搭配赛禁止p图",
+      "images": [
+        "images/第10期/rank1.png",
+        "images/第10期/rank2.png",
+        "images/第10期/rank3.jpeg"
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "image": "images/第10期/rank1.png",
+          "name": "化鹤"
+        },
+        {
+          "rank": 2,
+          "image": "images/第10期/rank2.png",
+          "name": "Gaeuliluo"
+        },
+        {
+          "rank": 3,
+          "image": "images/第10期/rank3.jpeg",
+          "name": "芋圆奶绿"
+        }
+      ]
     }
   ]
 }
