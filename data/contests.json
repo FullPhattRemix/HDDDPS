@@ -289,6 +289,35 @@
           "name": "芋圆奶绿"
         }
       ]
+    },
+    {
+      "id": 11,
+      "title": "第11期",
+      "theme": "荒原复国中",
+      "date": "2026-12-31",
+      "description": "本期主题：荒原复国中，本期搭配赛允许p图",
+      "images": [
+        "images/第11期/rank1.png",
+        "images/第11期/rank2.png",
+        "images/第11期/rank3.png"
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "image": "images/第11期/rank1.png",
+          "name": "Yeri"
+        },
+        {
+          "rank": 2,
+          "image": "images/第11期/rank2.png",
+          "name": "霜珩"
+        },
+        {
+          "rank": 3,
+          "image": "images/第11期/rank3.png",
+          "name": "森森"
+        }
+      ]
     }
   ]
 }
